@@ -1,0 +1,2 @@
+export function cartAction({value,cod,confirmed}){if(cod&&!confirmed)return{action:'Confirm COD address and intent',why:'Unconfirmed COD is the top RTO risk'};if(value>=2000)return{action:'Offer help and delivery clarity, no fake discount',why:'High-value cart, answer objections first'};if(value>0)return{action:'Remind with checkout link',why:'Low-friction reminder, stop on purchase or opt-out'};return{action:'No action',why:'Empty cart'}}
+export function enquiryCheck(e){return Boolean(e&&e.name&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e.email||'')&&e.message)}

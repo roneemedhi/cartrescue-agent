@@ -1,0 +1,8 @@
+{
+  "app": "cartrescue-agent",
+  "status": "ok",
+  "version": "1.0.0",
+  "mode": "simulated-demo-enquiry-only",
+  "agent": "Cart + COD Rescue Agent",
+  "proposedUrl": "https://cartrescue.productbyronee.me"
+}
