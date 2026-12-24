@@ -2,7 +2,9 @@
 
 Recovers abandoned carts, confirms COD orders, flags RTO risk, and stops on purchase or opt-out.
 
-- Proposed live URL (not published yet): https://cartrescue.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://cartrescue.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
 - Proposed repo: `roneemedhi/cartrescue-agent` (not created yet)
 - Buyer: Shopify D2C brands, ₹5L+/mo GMV
 - Pricing: ₹9,999 setup + ₹4,999/mo + Meta costs
