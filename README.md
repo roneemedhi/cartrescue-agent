@@ -1,23 +1,52 @@
 # Cart + COD Rescue Agent
 
-Recovers abandoned carts, confirms COD orders, flags RTO risk, and stops on purchase or opt-out.
+> AI agent demo for ecommerce cart rescue.
+
+Abandoned carts and unconfirmed cash-on-delivery orders quietly leak revenue. This simulated demo shows an agent flow that recovers abandoned carts, confirms COD orders, flags return-to-origin risk, and stops on purchase or opt-out.
 
 🚀 **Live Interactive Demo:** [Launch App](https://cartrescue.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-- Proposed repo: `roneemedhi/cartrescue-agent` (not created yet)
-- Buyer: Shopify D2C brands, ₹5L+/mo GMV
-- Pricing: ₹9,999 setup + ₹4,999/mo + Meta costs
-- Kill criteria: Kill if recovered revenue is under 3x fee in 30 days, or opt-out rate over 2%.
-- Status: local simulated demo, enquiry-only, no payments, no live messaging, no hardcoded password. Enquiries save to browser localStorage only; admin inbox exports JSON.
+![Cart and COD Rescue Agent live demo home screen](docs/preview-desktop.jpg)
 
-## Run locally
-`npm run serve` then open http://localhost:8803
+## Overview
 
-## Test
-`npm test`
+A local simulated demo, enquiry-only. It does not send live messages and takes no payments. Enquiries in the demo save to browser localStorage only.
 
-## Publish (only after Ronee approval)
-Create public repo `roneemedhi/cartrescue-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `cartrescue.productbyronee.me`), verify title, footer, demo and `/health.json` in a fresh tab.
+## Who it is for
 
-© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
+Shopify and other direct-to-consumer ecommerce brands evaluating cart-recovery and COD-confirmation workflows.
+
+## Key Capabilities
+
+- Recover abandoned carts in the simulated flow.
+- Confirm cash-on-delivery orders.
+- Flag return-to-origin risk.
+- Stop on purchase or opt-out.
+- Save demo enquiries locally in the browser.
+
+## Tech Stack
+
+Static HTML and JavaScript, with `wrangler.jsonc` for Cloudflare Workers static assets.
+
+## Quickstart
+
+```bash
+npm run serve
+```
+
+Then open http://localhost:8803
+
+Run the tests with:
+
+```bash
+npm test
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused, describe how you tested them, and never commit secrets, API keys or personal information.
+
+## Licence
+
+All rights reserved. No licence file is included in this repository, so please ask before reusing the code.
