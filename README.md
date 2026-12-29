@@ -9,6 +9,8 @@ Abandoned carts and unconfirmed cash-on-delivery orders quietly leak revenue. Th
 
 ![Cart and COD Rescue Agent live demo home screen](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 A local simulated demo, enquiry-only. It does not send live messages and takes no payments. Enquiries in the demo save to browser localStorage only.
