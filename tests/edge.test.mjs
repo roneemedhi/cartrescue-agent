@@ -1,0 +1,15 @@
+import assert from "node:assert";
+import { cartAction, clampNumber, enquiryCheck } from "../src/logic.js";
+assert.equal(clampNumber(2000000), 1000000);
+assert.equal(clampNumber(-50), 0);
+assert.equal(clampNumber("nope"), 0);
+assert.equal(clampNumber(Infinity), 0);
+const wild = cartAction({ value: 2000000, cod: false, confirmed: true });
+assert.equal(wild.valueUsed, 1000000);
+assert.match(wild.note, /limited to 0 to 10,00,000/);
+assert.equal(cartAction({ value: -5 }).valueUsed, 0);
+assert.equal(cartAction({ value: "junk" }).action, "No action");
+assert.equal(cartAction().action, "No action");
+assert.equal(enquiryCheck({ name: "x".repeat(121), email: "a@b.co", message: "hi" }), false);
+assert.equal(enquiryCheck({ name: "A", email: "a@b.co", message: " " }), false);
+console.log("cartrescue-agent edge tests passed");
